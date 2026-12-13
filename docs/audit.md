@@ -69,10 +69,10 @@ The lexicon is built from manually maintained vocabulary and WordNet-derived dat
 ## Validation performed on the change branch
 
 - Created an isolated feature branch from the reviewed `draft` head.
-- Confirmed all 16 test paths declared across `TESTS` and `TESTS2` are represented by the validator's parsed inventory.
+- Confirmed all 17 test paths declared across `TESTS` and `TESTS2` are represented by the validator's parsed inventory.
 - Executed the inventory validator against a temporary fixture with all declared paths and release-list entries; it returned exit code 0.
 - Re-fetched the committed branch files and reviewed the resulting Makefile, documentation, script, and workflow contents.
-- Compared the feature branch with `draft`; it is ahead by 9 commits and has no base-branch divergence at the time of comparison.
+- Compared the feature branch with `draft`; it was ahead of the base at the time of comparison and had no base-branch divergence.
 
 Not run:
 - Native `make all` or `make test` against the real ES SDK.
