@@ -1,6 +1,6 @@
 EnglishScript word database format
 ----------------------------------
-
+ 
 - a more compact format to store word meanings for Alvin AI than
   by teaching them in English for Alvin AI.
 
