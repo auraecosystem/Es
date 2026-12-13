@@ -79,11 +79,11 @@ endif
 
 INC = es/*.es
 
-.PHONY: all test memtest apply release clean
+.PHONY: all test memtest apply release clean $(TESTS) $(TESTS2)
 
 all: $(ES_TARGET)
 
-%.test: $(ES_TARGET)
+%.test:
 	@echo "RUNNING TEST SCRIPT $@"
 	@$(ESTEST) -r -3 -b -s $@ $(ES_TARGET) > $(DEBUG_TARGET)
 	@echo "TESTING $@ OK"
@@ -91,7 +91,7 @@ all: $(ES_TARGET)
 $(ES_TARGET): $(ES_SRC) $(INC)
 	$(ESC) --app-version=$(VERSION) -I . -I $(ES_INCS) $< -o $@ > /dev/null
 
-test: $(TESTS) $(TESTS2)
+test: $(ES_TARGET) $(TESTS) $(TESTS2)
 
 memtest:
 	$(MAKE) MEMCHECK=1 test
