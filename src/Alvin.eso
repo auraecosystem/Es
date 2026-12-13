@@ -1,0 +1,24 @@
+$ es-sh -r -3 alvin.eso
+EnglishScript Shell v0.1.2
+
+
+> Begin.
+< Ok. What is your name? 
+> "Neomind".
+< Do you have a family? 
+> Yes.
+< What are members of your family? 
+> I.
+< Does John have a family? 
+> Yes.
+< What are members of John's family? 
+> You and I.
+< Does Sarah have a family? 
+> I don't know.
+< Ok. 
+> Tell me about me.
+< Ok. You are a man. You have the family. You have the name "Neomind". You are an engineer.
+> Tell me about John's family.
+< Ok. John's family has the members. John has the family. 
+> Tell me about the members.
+< Ok. John's family has the members. The members of John's family include me and you. 
