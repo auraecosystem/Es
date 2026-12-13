@@ -1,0 +1,50 @@
+name: Repository checks
+
+on:
+  push:
+    branches:
+      - draft
+      - "audit/**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-checks:
+    name: Static repository checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Alvin test inventory
+        run: python3 scripts/check-test-inventory.py
+
+      - name: Validate Python source syntax
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          files = sorted(Path("src/words").glob("*.py"))
+          if not files:
+              raise SystemExit("No word-generation Python files found")
+          for path in files:
+              compile(path.read_text(encoding="utf-8"), str(path), "exec")
+          print(f"Python syntax OK ({len(files)} files)")
+          PY
+
+      - name: Parse word-data Makefile
+        run: make --dry-run --directory=src/words all
+
+      - name: Check patch whitespace
+        run: git diff --check
