@@ -1,3 +1,16 @@
+/*
+ * Copyright (C) 2009–2026 Tommi Mänttäri
+ *
+ * This file is part of EnglishScript.
+ *
+ * EnglishScript is dual-licensed:
+ *   - GNU Lesser General Public License v2.1 only (see LICENSE)
+ *   - Commercial license (support@simua.com)
+ *
+ * See https://www.englishscript.com/licensing for commercial licensing.
+ *
+ * SPDX-License-Identifier: LGPL-2.1-only
+ */
 ?<Hi.
 ?<My name is "Alvin".
 ?<The name is "Alvin".
@@ -43,7 +56,7 @@
 <Yes.
 >    Remember the numbers. /* FIXME: this should not be needed. The telling about the thing should move the "be a number" verb away from the auxiliary verbs of the "convert" verb. */
 <    Ok.
->    Ask someone that what are the numbers?
+>    Ask that someone that what are the numbers?
 <    Ok.
 >    Convert the string literal to characters with the ascii characters.
 <    Ok.
@@ -53,7 +66,7 @@
 <    Yes.
 >        Say "Yes".
 <        Ok.
->        Tell someone that the numbers are correct.
+>        Tell that someone that the numbers are correct.
 <        Ok.
 >        Forget /*that*/ the result /*is equal*/. /*FIXME: this should not be needed.*/
 <        Ok.
@@ -61,7 +74,7 @@
 <    Yes.
 >        Say "No".
 <        Ok.
->        Tell someone that the numbers are incorrect.
+>        Tell that someone that the numbers are incorrect.
 <        Ok.
 >        Forget /*that*/ the result /*is not equal*/. /*FIXME: this should not be needed.*/
 <        Ok.

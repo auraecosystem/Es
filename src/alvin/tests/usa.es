@@ -1,3 +1,16 @@
+/*
+ * Copyright (C) 2009–2026 Tommi Mänttäri
+ *
+ * This file is part of EnglishScript.
+ *
+ * EnglishScript is dual-licensed:
+ *   - GNU Lesser General Public License v2.1 only (see LICENSE)
+ *   - Commercial license (support@simua.com)
+ *
+ * See https://www.englishscript.com/licensing for commercial licensing.
+ *
+ * SPDX-License-Identifier: LGPL-2.1-only
+ */
 A politician has a political affiliation.
 A president is a politician.
 A person has a picture.
@@ -19,7 +32,7 @@ End.
 
 To tell someone about a president.
     Show the president.
-    Tell someone about the president.
+    Tell that someone about the president.
 End.
 
 /*Presidency[a]   President   Prior office[b] Party[c]    Term[d] Vice President*/

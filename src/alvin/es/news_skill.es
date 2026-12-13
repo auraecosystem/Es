@@ -1,3 +1,16 @@
+/*
+ * Copyright (C) 2009–2026 Tommi Mänttäri
+ *
+ * This file is part of EnglishScript.
+ *
+ * EnglishScript is dual-licensed:
+ *   - GNU Lesser General Public License v2.1 only (see LICENSE)
+ *   - Commercial license (support@simua.com)
+ *
+ * See https://www.englishscript.com/licensing for commercial licensing.
+ *
+ * SPDX-License-Identifier: LGPL-2.1-only
+ */
 "news" is a noun.
 The noun "news" is uncountable.
 
@@ -13,11 +26,11 @@ End.
 To read news reports to someone.
     For each of the news reports.
         Remember shortly the news report.
-        Tell someone about the news report.
-        Until someone asks you to continue, then.
+        Tell that someone about the news report.
+        Until that someone asks you to continue, then.
             Wait.
         End.
-        Forget that someone asks you to continue.
+        Forget that that someone asks you to continue.
     End.
 End.
 

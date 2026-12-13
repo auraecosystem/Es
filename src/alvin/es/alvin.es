@@ -1,12 +1,25 @@
+/*
+ * Copyright (C) 2009–2026 Tommi Mänttäri
+ *
+ * This file is part of EnglishScript.
+ *
+ * EnglishScript is dual-licensed:
+ *   - GNU Lesser General Public License v2.1 only (see LICENSE)
+ *   - Commercial license (support@simua.com)
+ *
+ * See https://www.englishscript.com/licensing for commercial licensing.
+ *
+ * SPDX-License-Identifier: LGPL-2.1-only
+ */
 To know something.
-  Focus on something.
-  Ask me something.
+  Focus on that something.
+  Ask me that something.
   Unfocus.
 End.
 
 To know about something.
-  Focus on something.
-  Ask me to tell you about something.
+  Focus on that something.
+  Ask me to tell you about that something.
   Unfocus.
 End.
 
