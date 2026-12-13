@@ -27,7 +27,7 @@ Alvin is a conversational, programmable assistant: users can teach it facts and 
 5. **Host integrations:** Device/runtime functions such as image selection, camera, TTS, telephony, network, and robotics are exposed through the runtime/host API. Their availability must be verified in the target host.
 6. **Regression suite:** `.test` files express expected dialogues, facts, questions, and skill behavior against the compiled `.eso` application.
 
-See [docs/architecture.md](docs/architecture.md) for component details and [docs/development.md](docs/development.md) for setup, build, testing, and contribution guidance.
+See [docs/architecture.md](docs/architecture.md) for component details, [docs/development.md](docs/development.md) for setup/build/testing, and [docs/audit.md](docs/audit.md) for the source audit and remediation findings.
 
 ## Prerequisites
 
